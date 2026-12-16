@@ -68,7 +68,7 @@ numpy==2.5.5
 nvidia-nccl-cu13==2.32.7
 openpyxl==3.1.5
 packaging==26.4
-pandas==3.1.2
+pandas==2.3.3
 pandocfilters==1.5.1
 parso==0.8.8
 pexpect==4.9.0
@@ -84,6 +84,7 @@ Pygments==2.21.0
 pyparsing==3.3.4
 python-dateutil==4.0.0
 python-json-logger==4.2.0
+pytz==2026.6
 PyYAML==6.0.5
 pyzmq==27.3.0
 referencing==0.37.0
