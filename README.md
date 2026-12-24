@@ -34,13 +34,20 @@ Jalankan notebook dari folder `src/` (path data memakai `../dataset/`). Pandas d
 
 ## Ringkasan hasil
 
-Pasangan terbaik: **XGB ordinal tuned + dataset Korelasi**.
+Pasangan terbaik: XGB ordinal tuned + dataset Korelasi.
 
-| Metrik (test) | Nilai |
-|---|---|
-| F1-macro | 0,8040 (CI 95% 0,7950 sampai 0,8134) |
-| Akurasi | 0,8833 |
-| Recall Severe | 0,7245 |
-| QWK | 0,9070 |
+| Metrik (test)  | Nilai |
+| F1-macro       | 0,8040 (CI 95% 0,7950 sampai 0,8134) |
+| Akurasi        | 0,8834 |
+| Recall Severe  | 0,7245 |
+| QWK            | 0,9070 |
 
-Fitur paling berpengaruh: `mental_health_condition`, `sleep_duration_hrs`, dan `bmi`. Kriteria keberhasilan: F1-macro ≥ 0,75.
+F1-macro uji per kombinasi:
+|          | RF ordinal | XGB ordinal tuned | SVM    |
+| Full     | 0,7592     | 0,8046            | 0,6905 |
+| Korelasi | 0,7568     | 0,8040            | 0,6957 |
+| PCA      | 0,6801     | 0,6977            | 0,6744 |
+
+Analisis tambahan tanpa trio gejala (20 fitur): F1-macro uji 0,8035 (terimputasi)
+dan 0,8077 (tanpa imputasi), setara dengan pasangan terbaik.
+Uji 5 data dummy: 4 dari 5 benar. Kriteria keberhasilan: F1-macro ≥ 0,75.
