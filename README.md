@@ -6,9 +6,9 @@ Proyek Sains Data: memprediksi tingkat risiko gangguan tidur (Healthy, Mild, Mod
 
 ```
 dataset/              dataset_GANGGUAN_TIDUR.csv, Data_Dummy_5_Baris_Gangguan_Tidur.xlsx
-dataset/hasil_prep/   dibuat otomatis oleh notebook: Full, Korelasi, PCA (train dan test, 6 CSV), tidak ikut di-commit
+dataset/hasil_prep/   dibuat otomatis oleh notebook: Full, Korelasi, PCA (train dan test, 6 CSV)
 src/                  notebook utama
-hasil/                hasil grid 3x3 (dibuat otomatis, tidak ikut di-commit)
+hasil/                hasil grid 3x3
 requirements.txt
 ```
 
