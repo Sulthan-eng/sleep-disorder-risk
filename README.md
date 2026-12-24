@@ -5,10 +5,10 @@ Proyek Sains Data: memprediksi tingkat risiko gangguan tidur (Healthy, Mild, Mod
 ## Struktur folder
 
 ```
-dataset/   dataset_GANGGUAN_TIDUR.csv (100.000 baris) dan Data_Dummy_5_Baris_Gangguan_Tidur.xlsx
-src/       Abbie_Sulthan_mencoba_lagi_perbandingan_dataset.ipynb (notebook utama)
-hasil/     dibuat otomatis saat notebook dijalankan (tidak ikut di-commit)
-requirements.txt
+dataset/              dataset_GANGGUAN_TIDUR.csv, Data_Dummy_5_Baris_Gangguan_Tidur.xlsx
+dataset/hasil_prep/   dibuat otomatis oleh notebook: Full, Korelasi, PCA (train dan test, 6 CSV)
+src/                  notebook utama
+hasil/                hasil grid 3x3
 ```
 
 ## Cara menjalankan
